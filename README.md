@@ -17,20 +17,19 @@ in §5 of the paper from the saved sweep outputs.
 Tested on Python 3.11 / macOS. From a fresh clone:
 
 ```bash
-git clone https://github.com/neda77aa/qlearning-pricing-game.git
-cd qlearning-pricing-game
+git clone https://github.com/neda77aa/platform-led-pricing.git
+cd platform-led-pricing
 
 python3.11 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Pick a directory where the simulation outputs will live and remember the
-path; the regeneration scripts default to
-`/Users/neda/Desktop/UBC/PHD/Platform_Led_Pricing/Results/paper_results`,
-so either match that layout or edit the `RESULTS_ROOT` / `--root`
+Pick a directory where the simulation outputs will live, then point the
+regeneration scripts at it by editing the `RESULTS_ROOT` / `--root`
 variables at the top of `regen_paper_sweeps.sh` and
-`regen_paper_figures.py`.
+`regen_paper_figures.py` (or pass `--root /path/to/results` on the
+command line).
 
 ---
 
